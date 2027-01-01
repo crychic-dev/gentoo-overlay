@@ -3,8 +3,8 @@ inherit optfeature xdg
 DESCRIPTION="Matrix client"
 HOMEPAGE="https://github.com/crychic-dev/crychic"
 SRC_URI="
-  amd64? ( https://updates.crychic.moe/canary/canary-20270101.110758-869eaa7/crychic-canary-20270101.110758-869eaa7-linux-x86_64.tar.gz )
-  arm64? ( https://updates.crychic.moe/canary/canary-20270101.110758-869eaa7/crychic-canary-20270101.110758-869eaa7-linux-aarch64.tar.gz )
+  amd64? ( https://updates.crychic.moe/canary/canary-20270101.123841-6f8e7ad/crychic-canary-20270101.123841-6f8e7ad-linux-x86_64.tar.gz )
+  arm64? ( https://updates.crychic.moe/canary/canary-20270101.123841-6f8e7ad/crychic-canary-20270101.123841-6f8e7ad-linux-aarch64.tar.gz )
 "
 S="${WORKDIR}"
 LICENSE="AGPL-3+ GPL-3+ LGPL-2.1+"
@@ -28,5 +28,6 @@ pkg_postinst() {
     optfeature "V4L2 camera capture" media-plugins/gst-plugins-v4l2
     optfeature "echo cancellation and noise suppression in calls" "media-plugins/gst-plugins-webrtc media-plugins/gst-plugins-pulse"
     optfeature "native Opus encoding and decoding" media-libs/opus
+    optfeature "floating panels on Wayland compositors with layer-shell" gui-libs/gtk4-layer-shell
     optfeature "native file chooser and system settings integration" sys-apps/xdg-desktop-portal
 }
