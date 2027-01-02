@@ -3,8 +3,8 @@ inherit optfeature xdg
 DESCRIPTION="Matrix client"
 HOMEPAGE="https://github.com/crychic-dev/crychic"
 SRC_URI="
-  amd64? ( https://updates.crychic.moe/canary/canary-20270102.104400-152bc28/crychic-canary-20270102.104400-152bc28-linux-x86_64.tar.gz )
-  arm64? ( https://updates.crychic.moe/canary/canary-20270102.104400-152bc28/crychic-canary-20270102.104400-152bc28-linux-aarch64.tar.gz )
+  amd64? ( https://updates.crychic.moe/canary/canary-20270102.112842-4180444/crychic-canary-20270102.112842-4180444-linux-x86_64.tar.gz )
+  arm64? ( https://updates.crychic.moe/canary/canary-20270102.112842-4180444/crychic-canary-20270102.112842-4180444-linux-aarch64.tar.gz )
 "
 S="${WORKDIR}"
 LICENSE="AGPL-3+ GPL-3+ LGPL-2.1+"
